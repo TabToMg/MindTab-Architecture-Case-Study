@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 232" font-family="Calibri, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="lc-t lc-d">
+  <title id="lc-t">Human-led, multi-agent engineering lifecycle</title>
+  <desc id="lc-d">Six stages from human requirements to human acceptance. AI agents implement and review, automated gates verify, and a correction loop returns findings to implementation until no blocking finding remains. A no-go or a failed condition returns the work to the human lead.</desc>
+  <defs>
+    <marker id="lc-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b2545"/></marker>
+    <marker id="lc-arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9a5b00"/></marker>
+    <marker id="lc-arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6676"/></marker>
+  </defs>
+
+  <!-- Ownership row -->
+  <g font-size="10.5" font-weight="700" letter-spacing=".4" text-anchor="middle">
+    <text x="52" y="13" fill="#0b2545">ME</text>
+    <text x="167" y="13" fill="#0b2545">ME · AGENTS DRAFT</text>
+    <text x="282" y="13" fill="#1d4ed8">AI AGENTS</text>
+    <text x="397" y="13" fill="#1d4ed8">AI REVIEWER</text>
+    <text x="512" y="13" fill="#1f7a4d">AUTOMATED</text>
+    <text x="627" y="13" fill="#0b2545">ME</text>
+  </g>
+
+  <!-- Boxes: x = i*115, width 104 -->
+  <rect x="0"   y="20" width="104" height="112" rx="6" fill="#0b2545"/>
+  <rect x="115" y="20" width="104" height="112" rx="6" fill="#0b2545"/>
+  <rect x="230" y="20" width="104" height="112" rx="6" fill="#e8f0fc" stroke="#1d4ed8" stroke-width="1.4"/>
+  <rect x="345" y="20" width="104" height="112" rx="6" fill="#e8f0fc" stroke="#1d4ed8" stroke-width="1.4"/>
+  <rect x="460" y="20" width="104" height="112" rx="6" fill="#e6f4ec" stroke="#1f7a4d" stroke-width="1.4"/>
+  <rect x="575" y="20" width="104" height="112" rx="6" fill="#0b2545"/>
+
+  <g font-size="10.5" font-weight="700">
+    <text x="7" y="34" fill="#9fb8e6">1</text><text x="122" y="34" fill="#9fb8e6">2</text>
+    <text x="237" y="34" fill="#1d4ed8">3</text><text x="352" y="34" fill="#1d4ed8">4</text>
+    <text x="467" y="34" fill="#1f7a4d">5</text><text x="582" y="34" fill="#9fb8e6">6</text>
+  </g>
+
+  <g text-anchor="middle" font-size="12.5" font-weight="700">
+    <text x="52" y="47" fill="#fff">Requirements</text><text x="52" y="62" fill="#fff">and decisions</text>
+    <text x="167" y="47" fill="#fff">Specification</text><text x="167" y="62" fill="#fff">and architecture</text>
+    <text x="282" y="47" fill="#0b2545">Implementation</text>
+    <text x="397" y="47" fill="#0b2545">Independent</text><text x="397" y="62" fill="#0b2545">review</text>
+    <text x="512" y="47" fill="#0b2545">Quality gates</text>
+    <text x="627" y="47" fill="#fff">Acceptance</text><text x="627" y="62" fill="#fff">and release</text>
+  </g>
+
+  <g text-anchor="middle" font-size="11">
+    <g fill="#dbe6f7">
+      <text x="52" y="84">Scope and limits,</text><text x="52" y="98">risk level,</text><text x="52" y="112">definition of done</text>
+      <text x="167" y="84">Criteria, contracts</text><text x="167" y="98">and ADRs,</text><text x="167" y="112">approved by me</text>
+      <text x="627" y="84">Go / no-go on</text><text x="627" y="98">the evidence;</text><text x="627" y="112">merge and deploy</text><text x="627" y="126">approved apart</text>
+    </g>
+    <g fill="#1b2430">
+      <text x="282" y="70">Parallel agents,</text><text x="282" y="84">scoped context,</text><text x="282" y="98">one branch each,</text><text x="282" y="112">tests with code</text>
+      <text x="397" y="84">Another model,</text><text x="397" y="98">fresh session,</text><text x="397" y="112">findings P0–P3</text>
+      <text x="512" y="70">Tests, type</text><text x="512" y="84">checks, build,</text><text x="512" y="98">CI test gates</text><text x="512" y="112">on the exact</text><text x="512" y="126">commit</text>
+    </g>
+  </g>
+
+  <g stroke="#0b2545" stroke-width="1.6">
+    <line x1="104" y1="76" x2="113" y2="76" marker-end="url(#lc-arr)"/>
+    <line x1="219" y1="76" x2="228" y2="76" marker-end="url(#lc-arr)"/>
+    <line x1="334" y1="76" x2="343" y2="76" marker-end="url(#lc-arr)"/>
+    <line x1="449" y1="76" x2="458" y2="76" marker-end="url(#lc-arr)"/>
+    <line x1="564" y1="76" x2="573" y2="76" marker-end="url(#lc-arr)"/>
+  </g>
+
+  <!-- Correction loop: review and gates back to implementation -->
+  <path d="M 397 132 L 397 156 L 300 156 L 300 134" fill="none" stroke="#9a5b00" stroke-width="1.7" marker-end="url(#lc-arrA)"/>
+  <path d="M 512 132 L 512 156 L 397 156" fill="none" stroke="#9a5b00" stroke-width="1.7"/>
+  <text x="406" y="174" text-anchor="middle" font-size="11.4" font-weight="700" fill="#9a5b00">Correction loop: finding → fix → regression test → re-review, until no P0 or P1 is open</text>
+
+  <!-- Stop path back to me -->
+  <path d="M 627 132 L 627 196 L 52 196 L 52 134" fill="none" stroke="#5b6676" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#lc-arrG)"/>
+  <text x="340" y="215" text-anchor="middle" font-size="11" fill="#5b6676">A no-go, a failed condition or a wider scope stops the work and returns it to me for a decision</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 158" font-family="Calibri, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="rf-t rf-d">
+  <title id="rf-t">Representative integration: a guest's room-service order charged to the room</title>
+  <desc id="rf-d">A guest orders from the Guests app and asks to charge it to the room; the order is stored once. Staff accept it in the POS app. In one database transaction the backend creates one POS order, runs the Charge to Room command into the PMS folio and completes the acceptance. The guest then sees the charge on the folio. A failed charge rolls everything back; a replayed acceptance creates no second order or charge.</desc>
+  <defs>
+    <marker id="rf-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b2545"/></marker>
+  </defs>
+
+  <!-- Guests app -->
+  <rect x="0" y="28" width="118" height="66" rx="6" fill="#1d4ed8"/>
+  <g text-anchor="middle">
+    <text x="59" y="47" font-size="12.5" font-weight="700" fill="#fff">Guest orders</text>
+    <text x="59" y="62" font-size="11" fill="#dbe6f7">Guests app · asks for</text>
+    <text x="59" y="75" font-size="11" fill="#dbe6f7">room charge; stored</text>
+    <text x="59" y="88" font-size="11" fill="#dbe6f7">once per command id</text>
+  </g>
+  <line x1="118" y1="61" x2="134" y2="61" stroke="#0b2545" stroke-width="1.6" marker-end="url(#rf-a)"/>
+
+  <!-- POS app -->
+  <rect x="136" y="28" width="108" height="66" rx="6" fill="#1d4ed8"/>
+  <g text-anchor="middle">
+    <text x="190" y="47" font-size="12.5" font-weight="700" fill="#fff">Staff accept</text>
+    <text x="190" y="62" font-size="11" fill="#dbe6f7">POS app · one</text>
+    <text x="190" y="75" font-size="11" fill="#dbe6f7">acceptance id, reused</text>
+    <text x="190" y="88" font-size="11" fill="#dbe6f7">on any retry</text>
+  </g>
+  <line x1="244" y1="61" x2="260" y2="61" stroke="#0b2545" stroke-width="1.6" marker-end="url(#rf-a)"/>
+
+  <!-- One database transaction -->
+  <rect x="262" y="4" width="308" height="104" rx="7" fill="#e8f0fc" stroke="#0b2545" stroke-width="1.4"/>
+  <text x="416" y="20" text-anchor="middle" font-size="11.4" font-weight="700" letter-spacing=".5" fill="#0b2545">ONE DATABASE TRANSACTION · BACKEND</text>
+  <g text-anchor="middle">
+    <rect x="270" y="30" width="92" height="66" rx="5" fill="#0b2545"/>
+    <text x="316" y="49" font-size="12.5" font-weight="700" fill="#fff">POS order</text>
+    <text x="316" y="64" font-size="11" fill="#dbe6f7">one order,</text>
+    <text x="316" y="77" font-size="11" fill="#dbe6f7">stay and price</text>
+    <text x="316" y="90" font-size="11" fill="#dbe6f7">checked first</text>
+
+    <rect x="370" y="30" width="92" height="66" rx="5" fill="#0b2545"/>
+    <text x="416" y="49" font-size="12.5" font-weight="700" fill="#fff">Charge to Room</text>
+    <text x="416" y="64" font-size="11" fill="#dbe6f7">PMS folio lines,</text>
+    <text x="416" y="77" font-size="11" fill="#dbe6f7">payment; charge id</text>
+    <text x="416" y="90" font-size="11" fill="#dbe6f7">from acceptance id</text>
+
+    <rect x="470" y="30" width="92" height="66" rx="5" fill="#0b2545"/>
+    <text x="516" y="49" font-size="12.5" font-weight="700" fill="#fff">Accepted</text>
+    <text x="516" y="64" font-size="11" fill="#dbe6f7">receipt kept,</text>
+    <text x="516" y="77" font-size="11" fill="#dbe6f7">kitchen ticket</text>
+    <text x="516" y="90" font-size="11" fill="#dbe6f7">if routing is ready</text>
+  </g>
+  <g stroke="#9fb8e6" stroke-width="1.4">
+    <line x1="362" y1="63" x2="368" y2="63" marker-end="url(#rf-a)"/>
+    <line x1="462" y1="63" x2="468" y2="63" marker-end="url(#rf-a)"/>
+  </g>
+  <line x1="570" y1="61" x2="584" y2="61" stroke="#0b2545" stroke-width="1.6" marker-end="url(#rf-a)"/>
+
+  <!-- Guest sees the charge -->
+  <rect x="586" y="28" width="94" height="66" rx="6" fill="#1d4ed8"/>
+  <g text-anchor="middle">
+    <text x="633" y="47" font-size="12.5" font-weight="700" fill="#fff">On the folio</text>
+    <text x="633" y="62" font-size="11" fill="#dbe6f7">PMS and Guests</text>
+    <text x="633" y="75" font-size="11" fill="#dbe6f7">show the same</text>
+    <text x="633" y="88" font-size="11" fill="#dbe6f7">charge</text>
+  </g>
+
+  <!-- Outcomes -->
+  <rect x="0" y="120" width="334" height="34" rx="5" fill="#fdf3e1"/>
+  <text x="10" y="134" font-size="11.4" font-weight="700" fill="#9a5b00">Charge fails</text>
+  <text x="10" y="148" font-size="11" fill="#1b2430">Everything rolls back; the order stays pending.</text>
+  <rect x="346" y="120" width="334" height="34" rx="5" fill="#e6f4ec"/>
+  <text x="356" y="134" font-size="11.4" font-weight="700" fill="#1f7a4d">Acceptance replayed</text>
+  <text x="356" y="148" font-size="11" fill="#1b2430">Same linked POS order, flagged; no second order or charge.</text>
+</svg>
