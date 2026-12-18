@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Calibri, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="ie-t ie-d">
+  <title id="ie-t">Integration Engineering: from MindTab cloud applications to physical devices</title>
+  <desc id="ie-d">MindTab cloud applications create print and document jobs. The Ticket Bridge and the Document Print Bridge hold them. A Windows Local Agent on the property network pulls jobs over outbound HTTPS, runs them through a job loop and a compatibility registry, and hands them to device adapters for thermal printers, a cash drawer connected through a printer, and Windows document printing. Thermal printing was physically tested; the drawer opened from a command-line pulse; document printing was tested in an interactive session only. An eSCL scanning prototype is a separate command-line tool outside the service job flow. Payment terminal integration is designed only and not built. Simplified: no endpoints, ports or credentials.</desc>
+  <defs>
+    <marker id="ie-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b2545"/></marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="420" fill="#ffffff"/>
+
+  <!-- Tier headings -->
+  <g font-size="11" font-weight="700" fill="#475569" letter-spacing=".6">
+    <text x="10" y="18">CLOUD · MINDTAB</text>
+    <text x="270" y="18">PROPERTY NETWORK · WINDOWS LOCAL AGENT</text>
+    <text x="530" y="18">PHYSICAL DEVICES</text>
+  </g>
+
+  <!-- Cloud tier -->
+  <rect x="4" y="26" width="226" height="214" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+  <g>
+    <rect x="16" y="38" width="202" height="56" rx="6" fill="#1d4ed8"/>
+    <text x="28" y="58" font-size="12.5" font-weight="700" fill="#fff">MindTab apps and backend</text>
+    <text x="28" y="73" font-size="11" fill="#dbe6f7">POS and PMS create print and</text>
+    <text x="28" y="86" font-size="11" fill="#dbe6f7">document jobs</text>
+    <rect x="16" y="104" width="202" height="56" rx="6" fill="#1d4ed8"/>
+    <text x="28" y="124" font-size="12.5" font-weight="700" fill="#fff">Ticket Bridge</text>
+    <text x="28" y="139" font-size="11" fill="#dbe6f7">Receipts and tickets: claim,</text>
+    <text x="28" y="152" font-size="11" fill="#dbe6f7">lease and result</text>
+    <rect x="16" y="170" width="202" height="56" rx="6" fill="#1d4ed8"/>
+    <text x="28" y="190" font-size="12.5" font-weight="700" fill="#fff">Document Print Bridge</text>
+    <text x="28" y="205" font-size="11" fill="#dbe6f7">A4 documents for a Windows</text>
+    <text x="28" y="218" font-size="11" fill="#dbe6f7">printer queue</text>
+  </g>
+
+  <!-- Pull arrow -->
+  <line x1="262" y1="133" x2="234" y2="133" stroke="#0b2545" stroke-width="1.6" marker-end="url(#ie-a)"/>
+  <text x="248" y="122" font-size="10" fill="#0b2545" text-anchor="middle">pull</text>
+  <text x="248" y="150" font-size="10" fill="#0b2545" text-anchor="middle">HTTPS</text>
+
+  <!-- Agent tier -->
+  <rect x="264" y="26" width="226" height="214" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+  <g>
+    <rect x="276" y="38" width="202" height="56" rx="6" fill="#0b2545"/>
+    <text x="288" y="58" font-size="12.5" font-weight="700" fill="#fff">Job loop</text>
+    <text x="288" y="73" font-size="11" fill="#dbe6f7">Claims jobs outbound only;</text>
+    <text x="288" y="86" font-size="11" fill="#dbe6f7">records each locally, then reports</text>
+    <rect x="276" y="104" width="202" height="56" rx="6" fill="#0b2545"/>
+    <text x="288" y="124" font-size="12.5" font-weight="700" fill="#fff">Compatibility registry</text>
+    <text x="288" y="139" font-size="11" fill="#dbe6f7">Device profile and route per</text>
+    <text x="288" y="152" font-size="11" fill="#dbe6f7">destination</text>
+    <rect x="276" y="170" width="202" height="56" rx="6" fill="#0b2545"/>
+    <text x="288" y="190" font-size="12.5" font-weight="700" fill="#fff">Device adapters</text>
+    <text x="288" y="205" font-size="11" fill="#dbe6f7">ESC/POS over TCP, drawer pulse,</text>
+    <text x="288" y="218" font-size="11" fill="#dbe6f7">Windows print queue</text>
+  </g>
+
+  <!-- Adapter arrow -->
+  <line x1="492" y1="133" x2="520" y2="133" stroke="#0b2545" stroke-width="1.6" marker-end="url(#ie-a)"/>
+
+  <!-- Device tier -->
+  <rect x="524" y="26" width="232" height="214" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <g>
+    <rect x="536" y="38" width="208" height="56" rx="6" fill="#ffffff" stroke="#0b2545"/>
+    <text x="548" y="57" font-size="12.5" font-weight="700" fill="#0b2545">Thermal printing</text>
+    <text x="548" y="71" font-size="11" fill="#334155">iggual TP8002 · maxPOS MAX831</text>
+    <rect x="548" y="77" width="104" height="13" rx="6.5" fill="#15803d"/>
+    <text x="600" y="87" font-size="9.5" font-weight="700" fill="#fff" text-anchor="middle">PHYSICALLY TESTED</text>
+    <rect x="536" y="104" width="208" height="56" rx="6" fill="#ffffff" stroke="#0b2545"/>
+    <text x="548" y="123" font-size="12.5" font-weight="700" fill="#0b2545">Cash drawer</text>
+    <text x="548" y="137" font-size="11" fill="#334155">EQT-410 · pulse via printer port</text>
+    <rect x="548" y="143" width="84" height="13" rx="6.5" fill="#b45309"/>
+    <text x="590" y="153" font-size="9.5" font-weight="700" fill="#fff" text-anchor="middle">PARTLY TESTED</text>
+    <rect x="536" y="170" width="208" height="56" rx="6" fill="#ffffff" stroke="#0b2545"/>
+    <text x="548" y="189" font-size="12.5" font-weight="700" fill="#0b2545">Windows document printing</text>
+    <text x="548" y="203" font-size="11" fill="#334155">HP DeskJet 2800e · installed driver</text>
+    <rect x="548" y="209" width="84" height="13" rx="6.5" fill="#b45309"/>
+    <text x="590" y="219" font-size="9.5" font-weight="700" fill="#fff" text-anchor="middle">PARTLY TESTED</text>
+  </g>
+
+  <!-- Separate lanes -->
+  <rect x="4" y="258" width="370" height="78" rx="8" fill="#ffffff" stroke="#0b2545" stroke-dasharray="6 4"/>
+  <text x="18" y="279" font-size="10.5" font-weight="700" fill="#475569" letter-spacing=".5">DIAGNOSTIC PROTOTYPE · OUTSIDE THE SERVICE JOB FLOW</text>
+  <text x="18" y="298" font-size="12.5" font-weight="700" fill="#0b2545">eSCL scanner command-line tool</text>
+  <text x="18" y="313" font-size="11" fill="#334155">Known scanner endpoint; reads and negotiates capabilities.</text>
+  <text x="18" y="327" font-size="11" fill="#334155">Not connected to the PMS or POS.</text>
+  <rect x="250" y="288" width="112" height="13" rx="6.5" fill="#15803d"/>
+  <text x="306" y="298" font-size="9.5" font-weight="700" fill="#fff" text-anchor="middle">ONE PHYSICAL SCAN</text>
+
+  <rect x="386" y="258" width="370" height="78" rx="8" fill="#ffffff" stroke="#64748b" stroke-dasharray="6 4"/>
+  <text x="400" y="279" font-size="10.5" font-weight="700" fill="#475569" letter-spacing=".5">DESIGN BOUNDARY · NOT BUILT</text>
+  <text x="400" y="298" font-size="12.5" font-weight="700" fill="#0b2545">Payment terminal integration</text>
+  <text x="400" y="313" font-size="11" fill="#334155">No terminal adapter in the Local Agent. Provider validation,</text>
+  <text x="400" y="327" font-size="11" fill="#334155">physical testing and certification are pending.</text>
+  <rect x="644" y="288" width="100" height="13" rx="6.5" fill="#64748b"/>
+  <text x="694" y="298" font-size="9.5" font-weight="700" fill="#fff" text-anchor="middle">DESIGNED ONLY</text>
+
+  <!-- Legend -->
+  <g font-size="10.5" fill="#334155">
+    <rect x="4" y="356" width="12" height="12" rx="3" fill="#1d4ed8"/><text x="22" y="366">Cloud components · built, software-validated</text>
+    <rect x="270" y="356" width="12" height="12" rx="3" fill="#0b2545"/><text x="288" y="366">Local Agent service · built, software-validated</text>
+    <rect x="4" y="378" width="12" height="12" rx="3" fill="#15803d"/><text x="22" y="388">Physically tested, 29–31 August 2026</text>
+    <rect x="270" y="378" width="12" height="12" rx="3" fill="#b45309"/><text x="288" y="388">Partly tested</text>
+    <rect x="400" y="378" width="12" height="12" rx="3" fill="#64748b"/><text x="418" y="388">Designed only</text>
+  </g>
+  <text x="4" y="410" font-size="10" fill="#64748b">Simplified. Internal endpoints, ports, credentials and network details are omitted. Historical tests, not repeated against the current release.</text>
+</svg>

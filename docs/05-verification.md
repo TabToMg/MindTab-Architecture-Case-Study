@@ -1,6 +1,6 @@
 # 5 · Verification
 
-[← Human-led, AI-assisted engineering](04-ai-assisted-engineering.md) · [Overview](../README.md)
+[← Human-led, AI-assisted engineering](04-ai-assisted-engineering.md) · [Overview](../README.md) · [Integration Engineering →](06-integration-engineering.md)
 
 This page separates what is **tested**, what is **designed and documented**, and what is **not in place**. Figures come from the private repositories at a fixed commit and cannot be reproduced from this repository.
 
@@ -23,6 +23,7 @@ This page separates what is **tested**, what is **designed and documented**, and
 | **POS payments** | One payment can create several tax lines; voiding a room charge creates one refund, also when the void is replayed; another Property's booking returns "not found" | | |
 | **Tenancy** | Architecture tests on module boundaries; "not found" for another Property's data in the tested flows | Business → Property checks on the newer routes | Complete migration: older routes still use hotel-scoped checks |
 | **Printing** ([decision 2](03-decisions.md#decision-2--pull-based-printing-through-an-on-site-agent)) | Lease exclusion and expiry, recovery of the result report, scope isolation, durable local state, report retries | | That a crash can never produce a duplicate paper copy |
+| **Physical devices** ([section 6](06-integration-engineering.md#10-validation-matrix)) | Bench tests on 29–31 August 2026: touchscreen POS, thermal printing on two models, a drawer pulse from the command line, interactive A4 printing, one eSCL prototype scan | Document Print Bridge, built and software-validated | Service-context HP printing; POS-triggered drawer opening; PMS scanning; a payment terminal |
 | **Billing** | | Signature-checked, idempotent Stripe Billing webhook inbox | Commercial activation |
 | **Delivery** | CI test profiles, restore rehearsal on a test database, container smoke test | Exact-commit deploy job; separate merge and deployment approvals | Branch protection; required status checks |
 
